@@ -1,0 +1,178 @@
+{
+  "users_total": 85330,
+  "srm": {
+    "control_users": 42566,
+    "variant_users": 42764,
+    "chi2": 0.4594,
+    "p_value": 0.4978858895662796
+  },
+  "conversion": {
+    "control_rate": 0.11598,
+    "variant_rate": 0.12819,
+    "diff_pp": 1.221,
+    "relative_lift_pct": 10.52,
+    "z": 5.446,
+    "p_value": 5.159016573840758e-08,
+    "ci95_diff_pp": [
+      0.781,
+      1.66
+    ]
+  },
+  "revenue_per_user": {
+    "control_mean": 243.03,
+    "variant_mean": 262.67,
+    "diff": 19.64,
+    "relative_lift_pct": 8.08,
+    "z": 3.923,
+    "p_value": 8.731833430585152e-05
+  },
+  "segments": {
+    "device": {
+      "Android": {
+        "control_rate": 0.10994,
+        "variant_rate": 0.12692,
+        "diff_pp": 1.698,
+        "relative_lift_pct": 15.44,
+        "z": 5.699,
+        "p_value": 1.2083924548914429e-08,
+        "ci95_diff_pp": [
+          1.114,
+          2.281
+        ]
+      },
+      "Web": {
+        "control_rate": 0.11951,
+        "variant_rate": 0.12426,
+        "diff_pp": 0.475,
+        "relative_lift_pct": 3.97,
+        "z": 0.814,
+        "p_value": 0.41545735312266574,
+        "ci95_diff_pp": [
+          -0.668,
+          1.618
+        ]
+      },
+      "iOS": {
+        "control_rate": 0.12521,
+        "variant_rate": 0.13248,
+        "diff_pp": 0.726,
+        "relative_lift_pct": 5.8,
+        "z": 1.737,
+        "p_value": 0.08241799174321367,
+        "ci95_diff_pp": [
+          -0.093,
+          1.546
+        ]
+      }
+    },
+    "user_type": {
+      "new": {
+        "control_rate": 0.08627,
+        "variant_rate": 0.09785,
+        "diff_pp": 1.158,
+        "relative_lift_pct": 13.43,
+        "z": 3.714,
+        "p_value": 0.00020412007236902827,
+        "ci95_diff_pp": [
+          0.547,
+          1.77
+        ]
+      },
+      "returning": {
+        "control_rate": 0.13607,
+        "variant_rate": 0.1486,
+        "diff_pp": 1.253,
+        "relative_lift_pct": 9.21,
+        "z": 4.049,
+        "p_value": 5.1488387191119565e-05,
+        "ci95_diff_pp": [
+          0.647,
+          1.86
+        ]
+      }
+    }
+  },
+  "guardrails": {
+    "avg_load_sec": {
+      "control_mean": 2.359,
+      "variant_mean": 2.627,
+      "diff": 0.268
+    },
+    "refund_rate_pct": {
+      "control": 3.46,
+      "variant": 3.85
+    }
+  },
+  "daily": [
+    {
+      "date": "2025-06-01",
+      "control_cvr": 11.92,
+      "variant_cvr": 12.9
+    },
+    {
+      "date": "2025-06-02",
+      "control_cvr": 12.0,
+      "variant_cvr": 12.71
+    },
+    {
+      "date": "2025-06-03",
+      "control_cvr": 11.43,
+      "variant_cvr": 12.75
+    },
+    {
+      "date": "2025-06-04",
+      "control_cvr": 11.93,
+      "variant_cvr": 13.07
+    },
+    {
+      "date": "2025-06-05",
+      "control_cvr": 11.29,
+      "variant_cvr": 12.51
+    },
+    {
+      "date": "2025-06-06",
+      "control_cvr": 10.54,
+      "variant_cvr": 12.11
+    },
+    {
+      "date": "2025-06-07",
+      "control_cvr": 11.51,
+      "variant_cvr": 13.27
+    },
+    {
+      "date": "2025-06-08",
+      "control_cvr": 11.59,
+      "variant_cvr": 12.49
+    },
+    {
+      "date": "2025-06-09",
+      "control_cvr": 11.61,
+      "variant_cvr": 13.32
+    },
+    {
+      "date": "2025-06-10",
+      "control_cvr": 11.6,
+      "variant_cvr": 12.62
+    },
+    {
+      "date": "2025-06-11",
+      "control_cvr": 11.98,
+      "variant_cvr": 12.61
+    },
+    {
+      "date": "2025-06-12",
+      "control_cvr": 12.11,
+      "variant_cvr": 12.6
+    },
+    {
+      "date": "2025-06-13",
+      "control_cvr": 11.05,
+      "variant_cvr": 12.84
+    },
+    {
+      "date": "2025-06-14",
+      "control_cvr": 11.72,
+      "variant_cvr": 13.45
+    }
+  ]
+}
